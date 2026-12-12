@@ -7,7 +7,7 @@ default-members = ["crates/cli"]
 version = "0.3.0"
 edition = "2021"
 license = "Apache-2.0"
-repository = "https://github.com/kageyama-kotaro/vcad-jis"
+repository = "https://github.com/k49e/vcad-jis"
 publish = false
 
 [workspace.dependencies]

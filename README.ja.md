@@ -1,6 +1,6 @@
 # vcad-jis
 
-[English](README.md) · [リリース](https://github.com/kageyama-kotaro/vcad-jis/releases) · [規格の設定](standards/README.md) · [MCP](docs/mcp.md) · [開発手順](CONTRIBUTING.md)
+[English](README.md) · [リリース](https://github.com/k49e/vcad-jis/releases) · [規格の設定](standards/README.md) · [MCP](docs/mcp.md) · [開発手順](CONTRIBUTING.md)
 
 mm単位のバイナリSTLから、第三角法のA3横図面を作るRust製ツールです。CLI、寸法編集画面、AIから呼び出せるMCPサーバーを備えています。ビルド後はSTLだけでオフラインでも製図できます。
 
@@ -15,7 +15,7 @@ mm単位のバイナリSTLから、第三角法のA3横図面を作るRust製ツ
 Git、Rust 1.94.0、Cargo、リンカーを用意します。MacではXcode Command Line Toolsを使います。初回ビルドで依存ライブラリを取得します。vcad本体や日本語フォントの事前インストールは不要です。
 
 ```sh
-git clone https://github.com/kageyama-kotaro/vcad-jis.git
+git clone https://github.com/k49e/vcad-jis.git
 cd vcad-jis
 cargo build --release --locked
 ./target/release/vcad-jis samples demo

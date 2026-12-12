@@ -18,4 +18,4 @@ These examples are for review only. JIS compliance has not been verified.
 寸法と規格への適合を確認してください。
 
 Source / ソース
-https://github.com/kageyama-kotaro/vcad-jis
+https://github.com/k49e/vcad-jis

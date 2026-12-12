@@ -1,6 +1,6 @@
 # vcad-jis
 
-[日本語](README.ja.md) · [Releases](https://github.com/kageyama-kotaro/vcad-jis/releases) · [Drawing profiles](standards/README.md) · [MCP](docs/mcp.md) · [Contributing](CONTRIBUTING.md)
+[日本語](README.ja.md) · [Releases](https://github.com/k49e/vcad-jis/releases) · [Drawing profiles](standards/README.md) · [MCP](docs/mcp.md) · [Contributing](CONTRIBUTING.md)
 
 Turn one **binary STL in millimetres** into an A3 mechanical drawing. This Rust workspace provides a command-line tool, a native dimension editor and a local MCP server. STL input works offline after the build. The Japanese labels, line styles and dimension rules are based on selected JIS conventions.
 
@@ -15,7 +15,7 @@ The example above is generated from a synthetic 88 × 56 × 12 mm plate. Its fou
 Use Rust 1.94.0 with Cargo, Git and a system linker. On macOS, install the Xcode command line tools. The project downloads versioned crates using `Cargo.lock`. There is no separate CAD checkout or system font setup for the CLI.
 
 ```sh
-git clone https://github.com/kageyama-kotaro/vcad-jis.git
+git clone https://github.com/k49e/vcad-jis.git
 cd vcad-jis
 cargo build --release --locked
 ./target/release/vcad-jis samples demo
