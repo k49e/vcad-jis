@@ -43,3 +43,7 @@ The CLI uses the workspace default member. Use `--features gui` to opt in to the
 Start with a minimal synthetic case in [samples.rs](crates/geometry/src/samples.rs). Test both successful and rejected inputs. Run the example generator in a new directory and inspect dimensions and layer visibility in a PDF and DXF viewer. Use public-domain or self-authored data only. Do not include confidential CAD files, copies of standards, absolute paths, personal identifiers or production drawings in issues or fixtures.
 
 When updating the [profile](standards/README.md), record the edition and source and add tests on both sides of a band boundary. Keep general layout choices distinct from standard requirements. For a release, check the platform matrix, reproduce sample files from the tagged source and inspect the contents before publishing.
+
+## Release review
+
+A pushed version tag such as `v0.3.0` runs the platform matrix, bundles the Linux job's sample files with a SHA-256 checksum and stages a draft GitHub Release. Only the tag job can create the draft. Review its assets, add release notes and publish manually. The workflow does not publish binaries or packages to a registry.

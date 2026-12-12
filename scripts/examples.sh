@@ -10,3 +10,4 @@ for part in block shaft sleeve blind plate; do
     "$bin" draw "$out/$part" --input "$out/parts/$part.stl" --settings "$here/examples/$part.json"
 done
 cp "$here/assets/fonts/OFL.txt" "$here/assets/fonts/DraftSansJP-Regular.ttf" "$out/"
+cp "$here/NOTICE" "$here/LICENSE" "$here/examples/README.txt" "$out/"

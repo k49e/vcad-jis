@@ -268,15 +268,12 @@ pub fn draw(m: &TriangleMesh, c: &Settings, rings: &[&recognize::Cylinder]) -> R
     } else {
         vec![]
     };
-    let mut edges = DrawingSheet::new(SheetSize::A3);
-    edges.lines.clear();
-    edges.add_projected_view(&f, fc, k);
-    edges.add_projected_view(&r, rc, k);
-    normalize_edges(&mut edges.lines);
-    s.lines.append(&mut edges.lines);
-    s.arcs.append(&mut edges.arcs);
-    s.polygons.append(&mut edges.polygons);
-    s.texts.append(&mut edges.texts);
+    let first_edge = s.lines.len();
+    s.add_projected_view(&f, fc, k);
+    s.add_projected_view(&r, rc, k);
+    let mut edges = s.lines.split_off(first_edge);
+    normalize_edges(&mut edges);
+    s.lines.append(&mut edges);
     if !c.hidden_right {
         s.lines
             .retain(|l| l.class != L::Hidden || l.start.x < rc.x - depth * k / 2. - 1.);
