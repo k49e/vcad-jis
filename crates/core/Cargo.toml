@@ -1,0 +1,19 @@
+[package]
+name = "vcad-jis-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+vcad-jis-model.workspace = true
+vcad-jis-geometry.workspace = true
+vcad-jis-layout.workspace = true
+vcad-jis-export.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tempfile.workspace = true
+ureq.workspace = true
+vcad-kernel-tessellate.workspace = true

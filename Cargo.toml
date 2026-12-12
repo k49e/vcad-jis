@@ -1,0 +1,36 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+default-members = ["crates/cli"]
+
+[workspace.package]
+version = "0.3.0"
+edition = "2021"
+license = "Apache-2.0"
+repository = "https://github.com/kageyama-kotaro/vcad-jis"
+publish = false
+
+[workspace.dependencies]
+vcad-kernel-drafting = "=0.10.0"
+vcad-kernel-tessellate = "=0.10.0"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+sha2 = "0.10"
+ttf-parser = "0.25"
+subsetter = { version = "0.2", default-features = false }
+ureq = { version = "3", default-features = false }
+eframe = { version = "0.31", default-features = false, features = ["glow", "default_fonts", "x11"] }
+rfd = "0.15"
+chrono = { version = "0.4.45", default-features = false, features = ["clock"] }
+vcad-jis-model = { path = "crates/model" }
+vcad-jis-core = { path = "crates/core" }
+vcad-jis-geometry = { path = "crates/geometry" }
+vcad-jis-layout = { path = "crates/layout" }
+vcad-jis-export = { path = "crates/export" }
+vcad-jis-standards = { path = "crates/standards" }
+vcad-jis-gui = { path = "crates/gui" }
+vcad-jis-mcp = { path = "crates/mcp" }
+
+[profile.release]
+strip = true

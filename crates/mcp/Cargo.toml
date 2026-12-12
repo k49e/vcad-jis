@@ -1,0 +1,12 @@
+[package]
+name = "vcad-jis-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+vcad-jis-core.workspace = true
+vcad-jis-model.workspace = true
+serde_json.workspace = true

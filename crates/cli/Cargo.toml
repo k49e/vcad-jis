@@ -1,0 +1,23 @@
+[package]
+name = "vcad-jis"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+publish.workspace = true
+
+[dependencies]
+vcad-jis-core.workspace = true
+vcad-jis-model.workspace = true
+vcad-jis-mcp.workspace = true
+vcad-jis-geometry.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+vcad-jis-gui = { workspace = true, optional = true }
+
+[features]
+default = []
+gui = ["dep:vcad-jis-gui"]
+
+[dev-dependencies]
+sha2.workspace = true
